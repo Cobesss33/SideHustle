@@ -1,0 +1,7 @@
+# Core pipeline has no third-party deps beyond the stdlib + the ffmpeg/ffprobe
+# binaries on PATH. This file is for optional extras.
+
+# Auto-captions (transcription). Uncomment to enable `pipeline transcribe`:
+# faster-whisper>=1.0
+
+pytest>=8.0

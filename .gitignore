@@ -1,0 +1,17 @@
+# Raw footage and rendered exports are yours locally; they don't belong in
+# git. brief.md and edit_plan.json (the actual creative decisions) still get
+# tracked since they're small text files worth keeping in history.
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.webm
+*.srt
+.thumbs/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
